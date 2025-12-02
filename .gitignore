@@ -1,5 +1,7 @@
 *.in
 *.txt
+*_test.in
+
 inputs/
 data/
 
