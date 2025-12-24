@@ -38,7 +38,7 @@ if __name__ == "__main__":
         sys.exit(1)
 
     with open(INPUT_FILE) as f:
-        lines = [line.strip() for line in f if line.strip()]
+        lines = f.read().splitlines()
 
     print("Part 1:", part1(lines))
     print("Part 2:", part2(lines))
